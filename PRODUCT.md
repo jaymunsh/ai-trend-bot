@@ -35,8 +35,8 @@ with no message when nothing qualifies, and an operational cap of 30 items.
 
 ## Capabilities and Constraints
 
-- 30 configured sources: 9 official, 16 community/media and 5 research.
-- Nine of those are news outlets. The sum of configured candidate caps is 435;
+- 29 configured sources: 9 official, 15 community/media and 5 research.
+- Eight of those are news outlets. The sum of configured candidate caps is 420;
   it is not the number of fresh articles received per run.
 - URL deduplication, batched Gemini selection, event comparison against the
   previous 14 days, article-body extraction, Korean summaries and Telegram HTML.

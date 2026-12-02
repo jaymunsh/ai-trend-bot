@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="30개 출처의 AI 소식을 선별해 한국어 Telegram 브리핑으로 전달하는 개인 프로젝트. 수집 방식, Gemini 선별, 운영 구조와 개선 방향을 소개합니다."
+      content="29개 출처의 AI 소식을 선별해 한국어 Telegram 브리핑으로 전달하는 개인 프로젝트. 수집 방식, Gemini 선별, 운영 구조와 개선 방향을 소개합니다."
     />
     <meta name="theme-color" content="#f4f2eb" />
     <link rel="icon" type="image/png" href="assets/ai-news-robot.png" />
@@ -173,7 +173,7 @@
           <div class="stage-copy">
             <h3>여러 출처를 하나의 후보 목록으로.</h3>
             <p>
-              28개 RSS·Atom 피드와 Hacker News, Hugging Face API를 병렬로
+              27개 RSS·Atom 피드와 Hacker News, Hugging Face API를 병렬로
               조회합니다. 최근 48시간의 미발송 기사를 최신순으로 추리고,
               URL 중복 제거 후 출처별 상한을 적용합니다.
             </p>
@@ -181,7 +181,7 @@
           <dl class="stage-facts">
             <div>
               <dt>입력</dt>
-              <dd>30개 출처</dd>
+              <dd>29개 출처</dd>
             </div>
             <div>
               <dt>출력</dt>
@@ -189,7 +189,7 @@
             </div>
             <div>
               <dt>소스별 상한 합계</dt>
-              <dd>최대 435건 · 기간·중복 필터 적용 후</dd>
+              <dd>최대 420건 · 기간·중복 필터 적용 후</dd>
             </div>
           </dl>
         </div>
@@ -240,7 +240,7 @@
         <div class="section-heading">
           <div>
             <h2 id="sources-title">어디에서 가져오나요?</h2>
-            <p>뉴스 매체 9개를 포함해 총 30개 출처를 보고 있습니다.</p>
+            <p>뉴스 매체 8개를 포함해 총 29개 출처를 보고 있습니다.</p>
           </div>
           <span class="section-meta">config/sources.toml 기준</span>
         </div>
@@ -252,14 +252,14 @@
               aria-pressed="true"
               aria-controls="source-list"
             >
-              전체 <span>30</span></button
+              전체 <span>29</span></button
             ><button
               type="button"
               data-source-filter="media"
               aria-pressed="false"
               aria-controls="source-list"
             >
-              뉴스 매체 <span>9</span></button
+              뉴스 매체 <span>8</span></button
             ><button
               type="button"
               data-source-filter="official"
@@ -283,7 +283,7 @@
               큐레이터·커뮤니티 <span>7</span>
             </button>
           </div>
-          <p id="source-count" aria-live="polite">전체 30개 출처</p>
+          <p id="source-count" aria-live="polite">전체 29개 출처</p>
         </div>
         <div class="source-list-head" aria-hidden="true">
           <span>출처</span><span>수집 방식</span><span>후보 상한 / 회차</span>
@@ -361,14 +361,6 @@
           <li class="source-row" data-group="media">
             <div class="source-name">
               <strong>TechCrunch AI</strong
-              ><span class="source-kind">뉴스 매체</span>
-            </div>
-            <span class="source-method">RSS / Atom</span
-            ><span class="source-cap">15건</span>
-          </li>
-          <li class="source-row" data-group="media">
-            <div class="source-name">
-              <strong>VentureBeat AI</strong
               ><span class="source-kind">뉴스 매체</span>
             </div>
             <span class="source-method">RSS / Atom</span
@@ -513,7 +505,7 @@
           </li>
         </ul>
         <p class="source-note">
-          소스별 상한은 선별에 넘기는 후보 수입니다. 합계 435건은 최대치이며
+          소스별 상한은 선별에 넘기는 후보 수입니다. 합계 420건은 최대치이며
           실제 신규 기사 수나 발송량을 뜻하지 않습니다. 게시일이 없거나 잘못된 글은
           경고를 남기고 날짜가 확인된 글 뒤에 후보로 넣습니다. 출처 실패 시 해당 소스를 건너뜁니다.
         </p>

@@ -91,13 +91,6 @@ max_items = 15
 
 
 [[feeds]]
-name = "VentureBeat AI"
-url = "https://venturebeat.com/category/ai/feed/"
-category = "community"
-max_items = 15
-
-
-[[feeds]]
 name = "The Verge AI"
 url = "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
 category = "community"
